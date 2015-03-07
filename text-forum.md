@@ -41,6 +41,7 @@ les donnés qui sont enregistré sont :
 la faction, le nom de la planètes, la population, le nom du joueur, les coordonné (x, y, position dans le système) le secteur et l'id de la planètes
 
 
-**instillation de l'userscript**
+**installation de l'userscript**
+
 Cette user script nécessite d'avoir greasemonkey (firefox) ou tampermonkey (chrome).
 Allez ensuite sur <https://github.com/ChickenStorm/commercial_route_database_project/blob/master/userScript/commercial_route_improve.user.js> et appuyez sur "raw"
