@@ -4,7 +4,7 @@
 
 ## introduction 
 
-Lors de nos discutions avec les Membre du Conseille de la Grande Alliance, nous avons remarqué que trouvé des routes commercial entre nous prenait beaucoup de temps et sur tout les routes ne sont pas optimal et que nos planètes n'était pas assez remplie. J'ai donc décidé de mettre en place un moyen de trouvé des routes plus efficacement.
+Lors de nos discutions avec les Membre du Conseille de la Grande Alliance, nous avons remarqué que trouver des routes commercial entre nous prenait beaucoup de temps et sur tout les routes ne sont pas optimal et que nos planètes n'était pas assez remplie. J'ai donc décidé de mettre en place un moyen de trouver des routes plus efficacement.
 
 
 ## Lien
@@ -25,7 +25,7 @@ pour commencé  entrée juste un champ de recherche puis appuyer sur « cherche
 
 Après avoir effectué les deux recherche appuyer sur calculé à droite (si votre écran est en faible résolution il se peut qu'il faut scrol vers la  droite pour voir apparaître de bouton )
 
-des liste plus petit diminue le temps de la recherche
+des listes plus petites diminuent le temps de la recherche
 
 
 ### userscript
