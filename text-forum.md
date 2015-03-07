@@ -4,7 +4,7 @@
 
 **introduction**
 
-Lors de nos discutions avec les Membre du Conseille de la Grande Alliance, nous avons remarqué que trouvé des routes commercial entre nous prenait beaucoup de temps et sur tout les routes ne sont pas optimal et que nos planètes n'était pas assez remplie. J'ai donc décidé de mettre en place un un moyen de trouvé des routes plus efficacement.
+Lors de nos discutions avec les Membre du Conseille de la Grande Alliance, nous avons remarqué que trouvé des routes commercial entre nous prenait beaucoup de temps et sur tout les routes ne sont pas optimal et que nos planètes n'était pas assez remplie. J'ai donc décidé de mettre en place un moyen de trouvé des routes plus efficacement.
 
 
 **Lien**
