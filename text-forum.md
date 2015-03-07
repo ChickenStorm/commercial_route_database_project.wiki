@@ -30,7 +30,7 @@ des liste plus petit diminue le temps de la recherche
 
 ### userscript
 
-appuyer sur « partagé ». le bouton met 1 seconde pour apparaître.
+appuyer sur « partage ». le bouton met 1 seconde pour apparaître.
 
 ![Alt text](https://dl.dropboxusercontent.com/u/110049848/asylamba/beta%201/userscript_routes_com_share.png)
 
